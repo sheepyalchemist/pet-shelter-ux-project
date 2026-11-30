@@ -1,0 +1,17 @@
+CHANGES:
+- commented out original validity checks for input fields. Required attribute in input elements already have functionality to deal with incomplete fields
+
+- moved submit and reset buttons inside the form element to use the functionality provided by required attribute in input element
+
+- added div w/ ID msgHolder to html file directly under submission & reset buttons to accommodate success message 
+
+- added a seconnd div w/ ID resetMsg to htl file under msgHolder div 
+
+- added successful submission message in js.
+
+- added reset functionality to reset button by using type="reset" attribute in button tag
+
+- added "Form Reset" message by creating reset function in script file
+
+- added minimal styling to div holding success message 
+(ID: msgHolder)
